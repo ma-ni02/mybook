@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  --shelf-wood: #8B5E3C;
+  --shelf-wood-dark: #6B4423;
+  --shelf-shadow: rgba(0,0,0,0.3);
+}
